@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply Inter font and set base background */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background-color: #1a1a1a;
+}
